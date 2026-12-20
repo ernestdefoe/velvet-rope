@@ -158,3 +158,9 @@
     flex-basis: calc(100% - 40px);
   }
 }
+
+// Right-to-left: the veil's lines fade out toward the left, where the text ends.
+.VelvetRope-veil:dir(rtl) {
+  -webkit-mask-image: linear-gradient(to left, #000 70%, transparent);
+  mask-image: linear-gradient(to left, #000 70%, transparent);
+}
